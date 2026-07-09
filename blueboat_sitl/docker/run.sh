@@ -14,8 +14,9 @@ then
     chmod a+r $XAUTH
 fi
 
-local_gz_ws="/home/markus/sailboat_simulation/gz_ws"
-local_SITL_Models="/home/markus/sailboat_simulation/SITL_Models"
+SCRIPT_DIR="$(dirname "${BASH_SOURCE[0]}")"
+local_gz_ws="$SCRIPT_DIR/../../gz_ws"
+local_SITL_Models="$SCRIPT_DIR/../../SITL_Models"
 
 docker run -it \
     --rm \
