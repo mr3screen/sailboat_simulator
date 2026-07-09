@@ -84,7 +84,8 @@ RUN git clone https://github.com/ArduPilot/ardupilot.git --recurse-submodules
 
 # Checkout the commit which works fdor BlueROV2
 WORKDIR /home/$USERNAME/ardupilot
-RUN git checkout aca9940534
+RUN git checkout aca9940534 \
+  && git submodule update --init --recursive
 
 
 # Install ArduSub prereqs (this also appends to .bashrc)
