@@ -416,6 +416,7 @@ src/systems/wind/CMakeFiles/asv_sim2-wind-system.dir/Wind.cc.o: \
  /usr/include/gz/common5/gz/common/profiler/Export.hh \
  /usr/include/gz/common5/gz/common/profiler/detail/Export.hh \
  /usr/include/gz/common5/gz/common/SingletonT.hh \
+ /usr/include/gz/common5/gz/common/ProfilerImpl.hh \
  /usr/include/gz/msgs9/gz/msgs/Utility.hh \
  /usr/include/gz/math7/gz/math/AxisAlignedBox.hh \
  /usr/include/gz/math7/gz/math/Line3.hh \

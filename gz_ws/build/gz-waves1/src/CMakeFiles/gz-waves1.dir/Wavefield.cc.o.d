@@ -470,17 +470,19 @@ src/CMakeFiles/gz-waves1.dir/Wavefield.cc.o: \
  /usr/include/gz/math7/gz/math/Line2.hh \
  /usr/include/gz/math7/gz/math/detail/WellOrderedVector.hh \
  /usr/include/gz/math7/gz/math/detail/Box.hh \
- /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/math7/gz/math/Capsule.hh \
  /usr/include/gz/math7/gz/math/detail/Capsule.hh \
+ /usr/include/gz/math7/gz/math/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/WetVolume.hh \
  /usr/include/gz/math7/gz/math/Inertial.hh \
  /usr/include/gz/math7/gz/math/Matrix6.hh \
  /usr/include/gz/math7/gz/math/Pose3.hh \
+ /usr/include/gz/math7/gz/math/Sphere.hh \
+ /usr/include/gz/math7/gz/math/detail/Sphere.hh \
  /usr/include/gz/math7/gz/math/Color.hh \
  /usr/include/gz/math7/gz/math/Cone.hh \
  /usr/include/gz/math7/gz/math/detail/Cone.hh \
- /usr/include/gz/math7/gz/math/Cylinder.hh \
- /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
  /usr/include/gz/math7/gz/math/DiffDriveOdometry.hh \
  /usr/include/gz/math7/gz/math/Ellipsoid.hh \
  /usr/include/gz/math7/gz/math/detail/Ellipsoid.hh \
@@ -507,8 +509,6 @@ src/CMakeFiles/gz-waves1.dir/Wavefield.cc.o: \
  /usr/include/gz/math7/gz/math/SemanticVersion.hh \
  /usr/include/gz/math7/gz/math/SignalStats.hh \
  /usr/include/gz/math7/gz/math/SpeedLimiter.hh \
- /usr/include/gz/math7/gz/math/Sphere.hh \
- /usr/include/gz/math7/gz/math/detail/Sphere.hh \
  /usr/include/gz/math7/gz/math/SphericalCoordinates.hh \
  /usr/include/gz/math7/gz/math/Spline.hh \
  /usr/include/gz/math7/gz/math/Stopwatch.hh \
@@ -519,6 +519,7 @@ src/CMakeFiles/gz-waves1.dir/Wavefield.cc.o: \
  /usr/include/gz/math7/gz/math/detail/InterpolationPoint.hh \
  /usr/include/gz/math7/gz/math/detail/AxisIndex.hh \
  /usr/include/gz/math7/gz/math/Triangle.hh \
+ /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/math7/gz/math/Vector3Stats.hh /usr/include/c++/11/thread \
  /usr/include/c++/11/bits/std_thread.h \
  /usr/include/c++/11/bits/this_thread_sleep.h \

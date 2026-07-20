@@ -13,9 +13,13 @@ then
     fi
     chmod a+r $XAUTH
 fi
+# Resolve the repository root from the location of this script.
+# run.sh is in <repo>/blueboat_sitl/docker, so two directories up is the repo root.
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
+REPO_ROOT="$( cd "$SCRIPT_DIR/../.." >/dev/null 2>&1 && pwd )"
 
-local_gz_ws="/home/markus/sailboat_simulation/gz_ws"
-local_SITL_Models="/home/markus/sailboat_simulation/SITL_Models"
+local_gz_ws="$REPO_ROOT/gz_ws"
+local_SITL_Models="$REPO_ROOT/SITL_Models"
 
 docker run -it \
     --rm \

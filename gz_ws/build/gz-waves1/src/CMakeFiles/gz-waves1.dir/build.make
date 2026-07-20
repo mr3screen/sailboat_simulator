@@ -434,14 +434,14 @@ lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libfftw3.so
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgmpxx.so
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libmpfr.so
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgmp.so
-lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5-graphics.so.5.7.1
-lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5-profiler.so.5.7.1
-lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5.so.5.7.1
+lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5-graphics.so.5.8.0
+lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5-profiler.so.5.8.0
+lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-common5.so.5.8.0
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-msgs9.so.9.5.1
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libprotobuf.so
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libuuid.so
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libuuid.so
-lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-math7.so.7.5.1
+lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-math7.so.7.6.0
 lib/libgz-waves1.so.1.0.0: /usr/lib/x86_64-linux-gnu/libgz-utils2.so.2.2.1
 lib/libgz-waves1.so.1.0.0: src/CMakeFiles/gz-waves1.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/blueboat_sitl/gz_ws/build/gz-waves1/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Linking CXX shared library ../lib/libgz-waves1.so"

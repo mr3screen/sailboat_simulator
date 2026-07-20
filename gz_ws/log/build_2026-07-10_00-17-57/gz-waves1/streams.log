@@ -1,0 +1,923 @@
+[0.007s] Invoking command in '/home/blueboat_sitl/gz_ws/build/gz-waves1': /usr/bin/cmake /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUILD_TESTING=ON -DCMAKE_CXX_STANDARD=17 -DCMAKE_INSTALL_PREFIX=/home/blueboat_sitl/gz_ws/install
+[0.038s] -- The C compiler identification is GNU 11.4.0
+[0.071s] -- The CXX compiler identification is GNU 11.4.0
+[0.074s] -- Detecting C compiler ABI info
+[0.113s] -- Detecting C compiler ABI info - done
+[0.117s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.117s] -- Detecting C compile features
+[0.118s] -- Detecting C compile features - done
+[0.119s] -- Detecting CXX compiler ABI info
+[0.164s] -- Detecting CXX compiler ABI info - done
+[0.168s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.168s] -- Detecting CXX compile features
+[0.168s] -- Detecting CXX compile features - done
+[0.173s] -- gz-waves1 version 1.0.0
+[0.173s] -- Operating system is Linux
+[0.175s] -- Found CPack generators: DEB
+[1.313s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: iostreams system filesystem 
+[1.316s] -- Looking for gz-math7 -- found version 7.6.0
+[1.316s] -- Searching for dependencies of gz-math7
+[1.318s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.319s] -- Searching for dependencies of gz-utils2
+[1.319s] -- Searching for <gz-math7> component [eigen3]
+[1.321s] -- Looking for gz-math7-eigen3 -- found version 7.6.0
+[1.322s] -- Searching for dependencies of gz-math7-eigen3
+[1.327s] -- Looking for gz-math7 - found
+[1.327s] 
+[1.330s] -- Looking for gz-common5 -- found version 5.8.0
+[1.330s] -- Searching for dependencies of gz-common5
+[1.330s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.330s] -- Looking for dlfcn.h - found
+[1.333s] -- Looking for libdl - found
+[1.334s] -- Found DL: TRUE  
+[1.337s] -- Checking for module 'uuid'
+[1.346s] --   Found uuid, version 2.37.2
+[1.367s] -- Found UUID: TRUE  
+[1.367s] -- Searching for <gz-common5> component [graphics]
+[1.370s] -- Looking for gz-common5-graphics -- found version 5.8.0
+[1.370s] -- Searching for dependencies of gz-common5-graphics
+[1.370s] -- Looking for gz-math7 -- found version 7.6.0
+[1.376s] -- Found GzAssimp: TRUE (found version "5.2.0") 
+[1.376s] -- Searching for <gz-common5> component [events]
+[1.379s] -- Looking for gz-common5-events -- found version 5.8.0
+[1.379s] -- Searching for dependencies of gz-common5-events
+[1.379s] -- Looking for gz-math7 -- found version 7.6.0
+[1.380s] -- Looking for gz-common5 - found
+[1.380s] 
+[1.382s] -- Looking for gz-plugin2 -- found version 2.0.4
+[1.382s] -- Searching for dependencies of gz-plugin2
+[1.383s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.383s] -- Searching for dependencies of gz-utils2
+[1.383s] -- Searching for <gz-utils2> component [cli]
+[1.385s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[1.385s] -- Searching for dependencies of gz-utils2-cli
+[1.386s] -- Searching for <gz-plugin2> component [loader]
+[1.388s] -- Looking for gz-plugin2-loader -- found version 2.0.4
+[1.388s] -- Searching for dependencies of gz-plugin2-loader
+[1.389s] -- Searching for <gz-plugin2> component [register]
+[1.391s] -- Looking for gz-plugin2-register -- found version 2.0.4
+[1.391s] -- Searching for dependencies of gz-plugin2-register
+[1.392s] -- Looking for gz-plugin2 - found
+[1.392s] 
+[1.394s] -- Looking for gz-msgs9 -- found version 9.5.1
+[1.394s] -- Searching for dependencies of gz-msgs9
+[1.489s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.490s] -- Looking for gz-math7 -- found version 7.6.0
+[1.493s] -- Checking for module 'tinyxml2'
+[1.502s] --   Found tinyxml2, version 9.0.0
+[1.523s] -- Looking for gz-msgs9 - found
+[1.523s] 
+[1.526s] -- Looking for gz-transport12 -- found version 12.2.2
+[1.526s] -- Searching for dependencies of gz-transport12
+[1.547s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.550s] -- Checking for module 'libzmq >= 4'
+[1.558s] --   Found libzmq , version 4.3.4
+[1.582s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.586s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.586s] -- Looking for gz-msgs9 -- found version 9.5.1
+[1.586s] -- Looking for gz-transport12 - found
+[1.586s] 
+[1.589s] -- Looking for gz-rendering7 -- found version 7.5.0
+[1.589s] -- Searching for dependencies of gz-rendering7
+[1.589s] -- Looking for gz-math7 -- found version 7.6.0
+[1.590s] -- Looking for gz-common5 -- found version 5.8.0
+[1.590s] -- Searching for dependencies of gz-common5
+[1.590s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.590s] -- Looking for dlfcn.h - found
+[1.590s] -- Looking for libdl - found
+[1.594s] -- Searching for <gz-common5> component [graphics]
+[1.594s] -- Searching for <gz-common5> component [events]
+[1.594s] -- Searching for <gz-common5> component [geospatial]
+[1.597s] -- Looking for gz-common5-geospatial -- found version 5.8.0
+[1.597s] -- Searching for dependencies of gz-common5-geospatial
+[1.597s] -- Looking for gz-math7 -- found version 7.6.0
+[1.597s] -- Looking for gz-common5 -- found version 5.8.0
+[1.598s] -- Looking for gz-plugin2 -- found version 2.0.4
+[1.598s] -- Searching for dependencies of gz-plugin2
+[1.598s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.598s] -- Searching for <gz-plugin2> component [all]
+[1.600s] -- Looking for all libraries of gz-plugin2 -- found version 2.0.4
+[1.601s] -- Looking for gz-plugin2 -- found version 2.0.4
+[1.601s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.604s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL 
+[1.604s] -- Looking for gz-rendering7 - found
+[1.604s] 
+[1.609s] -- Looking for gz-sim7 -- found version 7.9.0
+[1.609s] -- Searching for dependencies of gz-sim7
+[1.611s] -- Looking for sdformat13 -- found version 13.9.0
+[1.612s] -- Searching for dependencies of sdformat13
+[1.615s] -- Looking for gz-math7 -- found version 7.6.0
+[1.616s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.616s] -- Looking for gz-plugin2 -- found version 2.0.4
+[1.617s] -- Looking for gz-transport12 -- found version 12.2.2
+[1.617s] -- Searching for dependencies of gz-transport12
+[1.649s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.652s] -- Checking for module 'libzmq >= 4'
+[1.661s] --   Found libzmq , version 4.3.4
+[1.688s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.688s] -- Looking for gz-msgs9 -- found version 9.5.1
+[1.688s] -- Searching for <gz-transport12> component [log]
+[1.691s] -- Looking for gz-transport12-log -- found version 12.2.2
+[1.691s] -- Searching for dependencies of gz-transport12-log
+[1.691s] -- Searching for <gz-transport12> component [parameters]
+[1.694s] -- Looking for gz-transport12-parameters -- found version 12.2.2
+[1.694s] -- Searching for dependencies of gz-transport12-parameters
+[1.694s] -- Looking for gz-msgs9 -- found version 9.5.1
+[1.695s] -- Looking for gz-common5 -- found version 5.8.0
+[1.695s] -- Searching for dependencies of gz-common5
+[1.695s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.695s] -- Looking for dlfcn.h - found
+[1.695s] -- Looking for libdl - found
+[1.700s] -- Searching for <gz-common5> component [profiler]
+[1.703s] -- Looking for gz-common5-profiler -- found version 5.8.0
+[1.703s] -- Searching for dependencies of gz-common5-profiler
+[1.703s] -- Searching for <gz-common5> component [events]
+[1.703s] -- Searching for <gz-common5> component [av]
+[1.706s] -- Looking for gz-common5-av -- found version 5.8.0
+[1.706s] -- Searching for dependencies of gz-common5-av
+[1.708s] -- Checking for module 'libswscale'
+[1.716s] --   Found libswscale, version 5.9.100
+[1.738s] -- Found SWSCALE: TRUE  
+[1.740s] -- Checking for module 'libavdevice >= 56.4.100'
+[1.748s] --   Found libavdevice , version 58.13.100
+[1.771s] -- Found AVDEVICE: TRUE (Required is at least version "56.4.100") 
+[1.774s] -- Checking for module 'libavformat'
+[1.783s] --   Found libavformat, version 58.76.100
+[1.806s] -- Found AVFORMAT: TRUE  
+[1.810s] -- Checking for module 'libavcodec'
+[1.818s] --   Found libavcodec, version 58.134.100
+[1.841s] -- Found AVCODEC: TRUE  
+[1.844s] -- Checking for module 'libavutil'
+[1.852s] --   Found libavutil, version 56.70.100
+[1.874s] -- Found AVUTIL: TRUE  
+[1.874s] -- Searching for <gz-common5> component [io]
+[1.878s] -- Looking for gz-common5-io -- found version 5.8.0
+[1.878s] -- Searching for dependencies of gz-common5-io
+[1.881s] -- Looking for gz-fuel_tools8 -- found version 8.2.0
+[1.881s] -- Searching for dependencies of gz-fuel_tools8
+[1.934s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[1.940s] -- Checking for module 'jsoncpp'
+[1.949s] --   Found jsoncpp, version 1.9.5
+[1.969s] -- Found JSONCPP: TRUE  
+[1.974s] -- Checking for module 'libzip'
+[1.982s] --   Found libzip, version 1.7.3
+[2.002s] -- Found ZIP: TRUE  
+[2.003s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.003s] -- Looking for gz-common5 -- found version 5.8.0
+[2.003s] -- Searching for dependencies of gz-common5
+[2.003s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.003s] -- Looking for dlfcn.h - found
+[2.003s] -- Looking for libdl - found
+[2.007s] -- Searching for <gz-common5> component [testing]
+[2.010s] -- Looking for gz-common5-testing -- found version 5.8.0
+[2.010s] -- Searching for dependencies of gz-common5-testing
+[2.011s] -- Looking for gz-math7 -- found version 7.6.0
+[2.011s] -- Looking for gz-msgs9 -- found version 9.5.1
+[2.014s] -- Looking for gz-gui7 -- found version 7.2.2
+[2.014s] -- Searching for dependencies of gz-gui7
+[2.032s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.032s] -- Looking for gz-math7 -- found version 7.6.0
+[2.033s] -- Looking for gz-common5 -- found version 5.8.0
+[2.033s] -- Looking for gz-plugin2 -- found version 2.0.4
+[2.033s] -- Looking for gz-transport12 -- found version 12.2.2
+[2.033s] -- Looking for gz-rendering7 -- found version 7.5.0
+[2.034s] -- Looking for gz-msgs9 -- found version 9.5.1
+[2.047s] -- Looking for gz-physics6 -- found version 6.7.0
+[2.047s] -- Searching for dependencies of gz-physics6
+[2.047s] -- Looking for gz-common5 -- found version 5.8.0
+[2.047s] -- Looking for gz-math7 -- found version 7.6.0
+[2.047s] -- Looking for gz-plugin2 -- found version 2.0.4
+[2.048s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.048s] -- Searching for <gz-physics6> component [heightmap]
+[2.051s] -- Looking for gz-physics6-heightmap -- found version 6.7.0
+[2.051s] -- Searching for dependencies of gz-physics6-heightmap
+[2.051s] -- Looking for gz-common5 -- found version 5.8.0
+[2.051s] -- Searching for <gz-physics6> component [mesh]
+[2.054s] -- Looking for gz-physics6-mesh -- found version 6.7.0
+[2.054s] -- Searching for dependencies of gz-physics6-mesh
+[2.054s] -- Looking for gz-common5 -- found version 5.8.0
+[2.054s] -- Searching for <gz-physics6> component [sdf]
+[2.056s] -- Looking for gz-physics6-sdf -- found version 6.7.0
+[2.057s] -- Searching for dependencies of gz-physics6-sdf
+[2.057s] -- Looking for sdformat13 -- found version 13.9.0
+[2.059s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.060s] -- Searching for dependencies of gz-sensors7
+[2.074s] -- Looking for gz-math7 -- found version 7.6.0
+[2.074s] -- Looking for gz-common5 -- found version 5.8.0
+[2.074s] -- Looking for gz-transport12 -- found version 12.2.2
+[2.074s] -- Looking for gz-rendering7 -- found version 7.5.0
+[2.075s] -- Looking for gz-msgs9 -- found version 9.5.1
+[2.075s] -- Looking for sdformat13 -- found version 13.9.0
+[2.075s] -- Searching for <gz-sensors7> component [air_pressure]
+[2.080s] -- Looking for gz-sensors7-air_pressure -- found version 7.3.1
+[2.080s] -- Searching for dependencies of gz-sensors7-air_pressure
+[2.081s] -- Searching for <gz-sensors7> component [air_speed]
+[2.083s] -- Looking for gz-sensors7-air_speed -- found version 7.3.1
+[2.083s] -- Searching for dependencies of gz-sensors7-air_speed
+[2.084s] -- Searching for <gz-sensors7> component [altimeter]
+[2.086s] -- Looking for gz-sensors7-altimeter -- found version 7.3.1
+[2.086s] -- Searching for dependencies of gz-sensors7-altimeter
+[2.086s] -- Searching for <gz-sensors7> component [imu]
+[2.089s] -- Looking for gz-sensors7-imu -- found version 7.3.1
+[2.089s] -- Searching for dependencies of gz-sensors7-imu
+[2.089s] -- Searching for <gz-sensors7> component [force_torque]
+[2.092s] -- Looking for gz-sensors7-force_torque -- found version 7.3.1
+[2.092s] -- Searching for dependencies of gz-sensors7-force_torque
+[2.092s] -- Searching for <gz-sensors7> component [logical_camera]
+[2.094s] -- Looking for gz-sensors7-logical_camera -- found version 7.3.1
+[2.095s] -- Searching for dependencies of gz-sensors7-logical_camera
+[2.095s] -- Searching for <gz-sensors7> component [magnetometer]
+[2.097s] -- Looking for gz-sensors7-magnetometer -- found version 7.3.1
+[2.098s] -- Searching for dependencies of gz-sensors7-magnetometer
+[2.098s] -- Searching for <gz-sensors7> component [navsat]
+[2.100s] -- Looking for gz-sensors7-navsat -- found version 7.3.1
+[2.100s] -- Searching for dependencies of gz-sensors7-navsat
+[2.101s] -- Searching for <gz-sensors7> component [rendering]
+[2.103s] -- Looking for gz-sensors7-rendering -- found version 7.3.1
+[2.103s] -- Searching for dependencies of gz-sensors7-rendering
+[2.103s] -- Searching for <gz-sensors7> component [lidar]
+[2.106s] -- Looking for gz-sensors7-lidar -- found version 7.3.1
+[2.106s] -- Searching for dependencies of gz-sensors7-lidar
+[2.106s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.106s] -- Searching for <gz-sensors7> component [gpu_lidar]
+[2.109s] -- Looking for gz-sensors7-gpu_lidar -- found version 7.3.1
+[2.109s] -- Searching for dependencies of gz-sensors7-gpu_lidar
+[2.109s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.109s] -- Searching for <gz-sensors7> component [camera]
+[2.112s] -- Looking for gz-sensors7-camera -- found version 7.3.1
+[2.112s] -- Searching for dependencies of gz-sensors7-camera
+[2.112s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.112s] -- Searching for <gz-sensors7> component [boundingbox_camera]
+[2.115s] -- Looking for gz-sensors7-boundingbox_camera -- found version 7.3.1
+[2.115s] -- Searching for dependencies of gz-sensors7-boundingbox_camera
+[2.115s] -- Searching for <gz-sensors7> component [segmentation_camera]
+[2.118s] -- Looking for gz-sensors7-segmentation_camera -- found version 7.3.1
+[2.118s] -- Searching for dependencies of gz-sensors7-segmentation_camera
+[2.118s] -- Searching for <gz-sensors7> component [depth_camera]
+[2.121s] -- Looking for gz-sensors7-depth_camera -- found version 7.3.1
+[2.121s] -- Searching for dependencies of gz-sensors7-depth_camera
+[2.121s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.121s] -- Searching for <gz-sensors7> component [rgbd_camera]
+[2.124s] -- Looking for gz-sensors7-rgbd_camera -- found version 7.3.1
+[2.124s] -- Searching for dependencies of gz-sensors7-rgbd_camera
+[2.124s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.124s] -- Searching for <gz-sensors7> component [thermal_camera]
+[2.127s] -- Looking for gz-sensors7-thermal_camera -- found version 7.3.1
+[2.127s] -- Searching for dependencies of gz-sensors7-thermal_camera
+[2.127s] -- Looking for gz-sensors7 -- found version 7.3.1
+[2.128s] -- Searching for <gz-sensors7> component [wide_angle_camera]
+[2.130s] -- Looking for gz-sensors7-wide_angle_camera -- found version 7.3.1
+[2.130s] -- Searching for dependencies of gz-sensors7-wide_angle_camera
+[2.131s] -- Looking for gz-rendering7 -- found version 7.5.0
+[2.131s] -- Looking for gz-math7 -- found version 7.6.0
+[2.131s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.148s] -- Looking for gz-sim7 - found
+[2.148s] 
+[2.148s] -- Looking for sdformat13 -- found version 13.9.0
+[2.149s] -- Looking for sdformat13 - found
+[2.149s] 
+[2.149s] -- Compiling against Gazebo Garden
+[2.189s] -- Checking for module 'OGRE-RTShaderSystem >= 1.9'
+[2.198s] --   Found OGRE-RTShaderSystem , version 1.9.0
+[2.224s] -- Checking for module 'OGRE-Terrain >= 1.9'
+[2.233s] --   Found OGRE-Terrain , version 1.9.0
+[2.263s] -- Checking for module 'OGRE-Overlay >= 1.9'
+[2.270s] --   Found OGRE-Overlay , version 1.9.0
+[2.297s] -- Checking for module 'OGRE-Paging >= 1.9'
+[2.305s] --   Found OGRE-Paging , version 1.9.0
+[2.331s] -- Looking for GzOGRE - found
+[2.331s] 
+[2.335s] -- Looking for OGRE using the name: OGRE2
+[2.376s] --   + component HlmsPbs: found
+[2.377s] --   + component HlmsUnlit: found
+[2.379s] --   + component Overlay: found
+[2.380s] --   + component PlanarReflections: found
+[2.381s] -- Looking for GzOGRE2 - found
+[2.381s] 
+[2.384s] [33mCMake Warning at /usr/lib/x86_64-linux-gnu/cmake/CGAL/CGALConfig.cmake:92 (message):
+[2.384s]   CGAL_DATA_DIR cannot be deduced, set the variable CGAL_DATA_DIR to set the
+[2.384s]   default value of CGAL::data_file_path()
+[2.384s] Call Stack (most recent call first):
+[2.384s]   CMakeLists.txt:168 (find_package)
+[2.384s] 
+[2.384s] [0m
+[2.385s] -- Using header-only CGAL
+[2.386s] -- Targetting Unix Makefiles
+[2.386s] -- Using /usr/bin/c++ compiler.
+[2.387s] -- Found GMP: /usr/lib/x86_64-linux-gnu/libgmp.so  
+[2.388s] -- Found MPFR: /usr/lib/x86_64-linux-gnu/libmpfr.so  
+[2.392s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.48")  
+[2.392s] -- Boost include dirs: /usr/include
+[2.392s] -- Boost libraries:    
+[2.392s] -- Using gcc version 4 or later. Adding -frounding-math
+[2.393s] -- Build type: RelWithDebInfo
+[2.393s] -- USING CXXFLAGS = ' -O2 -g -DNDEBUG'
+[2.393s] -- USING EXEFLAGS = ' '
+[2.394s] -- Requested component: Core
+[3.016s] -- 
+[3.016s] -- Searching for host SSE information
+[3.034s] -- SSE2 found
+[3.034s] -- SSE3 found
+[3.034s] -- SSE4.1 found
+[3.034s] -- SSE4.2 found
+[3.049s] -- Configuring library: gz-waves1-dynamic-geometry-system
+[3.050s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+[3.096s] -- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+[3.096s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+[3.144s] -- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+[3.144s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+[3.193s] -- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+[3.195s] -- Configuring library: gz-waves1-hydrodynamics-system
+[3.197s] -- Configuring library: gz-waves1-rendering
+[3.199s] -- Configuring library: gz-waves1-rendering-ogre2
+[3.201s] -- Configuring library: gz-waves1-waves-visual-system
+[3.202s] -- Configuring library: gz-waves1-waves-model-system
+[3.204s] -- Configuring library: gz-waves1
+[3.206s] -- Adding 13 UNIT tests
+[3.317s] -- Adding 7 PERFORMANCE tests
+[3.368s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: iostreams 
+[3.412s] -- Adding codecheck target
+[3.412s] -- Build configuration successful
+[3.412s] -- Build type: RelWithDebInfo
+[3.412s] -- Install prefix: /home/blueboat_sitl/gz_ws/install
+[3.413s] -- Configuring done
+[3.473s] -- Generating done
+[3.490s] -- Build files have been written to: /home/blueboat_sitl/gz_ws/build/gz-waves1
+[3.501s] Invoked command in '/home/blueboat_sitl/gz_ws/build/gz-waves1' returned '0': /usr/bin/cmake /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves -DCMAKE_BUILD_TYPE=RelWithDebInfo -DBUILD_TESTING=ON -DCMAKE_CXX_STANDARD=17 -DCMAKE_INSTALL_PREFIX=/home/blueboat_sitl/gz_ws/install
+[3.502s] Invoking command in '/home/blueboat_sitl/gz_ws/build/gz-waves1': /usr/bin/cmake --build /home/blueboat_sitl/gz_ws/build/gz-waves1 -- -j32 -l32
+[3.541s] [  1%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Physics.cc.o[0m
+[3.541s] [  2%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/SubMeshWithTangents.cc.o[0m
+[3.541s] [  5%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Algorithm.cc.o[0m
+[3.541s] [  5%] [32mBuilding CXX object test/gtest_vendor/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[3.541s] [  5%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Convert.cc.o[0m
+[3.541s] [  7%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Geometry.cc.o[0m
+[3.541s] [  7%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Grid.cc.o[0m
+[3.541s] [  7%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/MeshTools.cc.o[0m
+[3.542s] [  9%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/OceanTile.cc.o[0m
+[3.542s] [  9%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/PhysicalConstants.cc.o[0m
+[3.542s] [ 10%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/WaveParameters.cc.o[0m
+[3.542s] [ 11%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/WaveSimulation.cc.o[0m
+[3.543s] [ 12%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/TriangulatedGrid.cc.o[0m
+[3.543s] [ 13%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Utilities.cc.o[0m
+[3.543s] [ 15%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/LinearRandomFFTWaveSimulationRef.cc.o[0m
+[3.543s] [ 15%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/LinearRandomFFTWaveSimulation.cc.o[0m
+[3.543s] [ 17%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/Wavefield.cc.o[0m
+[3.543s] [ 17%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/WavefieldSampler.cc.o[0m
+[3.543s] [ 18%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/LinearRegularWaveSimulation.cc.o[0m
+[3.544s] [ 19%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/LinearRandomWaveSimulation.cc.o[0m
+[3.544s] [ 20%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/WaveSpreadingFunction.cc.o[0m
+[3.545s] [ 21%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/WaveSpectrum.cc.o[0m
+[3.545s] [ 22%] [32mBuilding CXX object src/CMakeFiles/gz-waves1.dir/TrochoidIrregularWaveSimulation.cc.o[0m
+[4.599s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[4.599s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRandomWaveSimulation.cc:24[m[K:
+[4.599s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[4.599s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[4.600s]       |                                                                        [01;36m[K^[m[K
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::Pressure(double, double, double, double&)[m[K’:
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:187:12:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.634s]   187 |     [01;35m[Kdouble x[m[K, double y, double z,
+[4.634s]       |     [01;35m[K~~~~~~~^[m[K
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:187:22:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ky[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.634s]   187 |     double x, [01;35m[Kdouble y[m[K, double z,
+[4.634s]       |               [01;35m[K~~~~~~~^[m[K
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:187:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kz[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.634s]   187 |     double x, double y, [01;35m[Kdouble z[m[K,
+[4.634s]       |                         [01;35m[K~~~~~~~^[m[K
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:188:13:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpressure[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.634s]   188 |     [01;35m[Kdouble &pressure[m[K)
+[4.634s]       |     [01;35m[K~~~~~~~~^~~~~~~~[m[K
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::Pressure(const Eigen::Ref<const Eigen::Array<double, -1, 1> >&, const Eigen::Ref<const Eigen::Array<double, -1, 1> >&, const Eigen::Ref<const Eigen::Array<double, -1, 1> >&, Eigen::Ref<Eigen::Array<double, -1, 1> >)[m[K’:
+[4.634s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:196:45:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.634s]   196 |     [01;35m[Kconst Eigen::Ref<const Eigen::ArrayXd>& x[m[K,
+[4.635s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[4.635s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:197:45:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ky[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.635s]   197 |     [01;35m[Kconst Eigen::Ref<const Eigen::ArrayXd>& y[m[K,
+[4.635s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[4.635s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:198:45:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kz[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.635s]   198 |     [01;35m[Kconst Eigen::Ref<const Eigen::ArrayXd>& z[m[K,
+[4.635s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[4.635s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:199:32:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpressure[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.635s]   199 |     [01;35m[KEigen::Ref<Eigen::ArrayXd> pressure[m[K)
+[4.635s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::ElevationAt(gz::waves::Index, gz::waves::Index, double&)[m[K’:
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:377:11:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kix[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   377 |     [01;35m[KIndex ix[m[K, Index iy,
+[4.660s]       |     [01;35m[K~~~~~~^~[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:377:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kiy[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   377 |     Index ix, [01;35m[KIndex iy[m[K,
+[4.660s]       |               [01;35m[K~~~~~~^~[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:378:13:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kh[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   378 |     [01;35m[Kdouble &h[m[K)
+[4.660s]       |     [01;35m[K~~~~~~~~^[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::DisplacementAt(gz::waves::Index, gz::waves::Index, double&, double&)[m[K’:
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:386:11:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kix[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   386 |     [01;35m[KIndex ix[m[K, Index iy,
+[4.660s]       |     [01;35m[K~~~~~~^~[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:386:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kiy[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   386 |     Index ix, [01;35m[KIndex iy[m[K,
+[4.660s]       |               [01;35m[K~~~~~~^~[m[K
+[4.660s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:387:13:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksx[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.660s]   387 |     [01;35m[Kdouble& sx[m[K, double& sy)
+[4.660s]       |     [01;35m[K~~~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:387:25:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksy[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   387 |     double& sx, [01;35m[Kdouble& sy[m[K)
+[4.661s]       |                 [01;35m[K~~~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::PressureAt(gz::waves::Index, gz::waves::Index, gz::waves::Index, double&)[m[K’:
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:395:11:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kix[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   395 |     [01;35m[KIndex ix[m[K, Index iy, Index iz,
+[4.661s]       |     [01;35m[K~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:395:21:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kiy[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   395 |     Index ix, [01;35m[KIndex iy[m[K, Index iz,
+[4.661s]       |               [01;35m[K~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:395:31:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kiz[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   395 |     Index ix, Index iy, [01;35m[KIndex iz[m[K,
+[4.661s]       |                         [01;35m[K~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:396:13:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpressure[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   396 |     [01;35m[Kdouble &pressure[m[K)
+[4.661s]       |     [01;35m[K~~~~~~~~^~~~~~~~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:[m[K In member function ‘[01m[Kvoid gz::waves::TrochoidIrregularWaveSimulation::Impl::PressureAt(gz::waves::Index, Eigen::Ref<Eigen::Array<double, -1, -1> >)[m[K’:
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:404:11:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kiz[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   404 |     [01;35m[KIndex iz[m[K,
+[4.661s]       |     [01;35m[K~~~~~~^~[m[K
+[4.661s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/TrochoidIrregularWaveSimulation.cc:405:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpressure[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.661s]   405 |     [01;35m[KEigen::Ref<Eigen::ArrayXXd> pressure[m[K)
+[4.661s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[4.697s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRandomWaveSimulation.cc:[m[K In member function ‘[01m[Kvirtual void gz::waves::LinearRandomWaveSimulation::SetSteepness(double)[m[K’:
+[4.697s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRandomWaveSimulation.cc:494:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kvalue[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.697s]   494 | void LinearRandomWaveSimulation::SetSteepness([01;35m[Kdouble value[m[K)
+[4.697s]       |                                               [01;35m[K~~~~~~~^~~~~[m[K
+[4.704s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[4.704s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRandomFFTWaveSimulation.cc:28[m[K:
+[4.704s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[4.704s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[4.704s]       |                                                                        [01;36m[K^[m[K
+[4.713s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[4.713s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRandomFFTWaveSimulationRef.cc:40[m[K:
+[4.713s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[4.713s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[4.713s]       |                                                                        [01;36m[K^[m[K
+[6.064s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[6.064s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/MeshTools.hh:28[m[K,
+[6.064s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/MeshTools.cc:16[m[K:
+[6.064s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[6.064s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[6.064s]       |                                                                        [01;36m[K^[m[K
+[6.252s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[6.252s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[6.252s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/OceanTile.cc:16[m[K:
+[6.252s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[6.252s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[6.252s]       |                                                                        [01;36m[K^[m[K
+[6.270s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[6.270s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/WaveParameters.cc:23[m[K:
+[6.270s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[6.270s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[6.270s]       |                                                                        [01;36m[K^[m[K
+[7.076s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[7.076s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Grid.cc:28[m[K:
+[7.076s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[7.076s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[7.076s]       |                                                                        [01;36m[K^[m[K
+[8.130s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[8.130s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/WavefieldSampler.cc:25[m[K:
+[8.130s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[8.130s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[8.131s]       |                                                                        [01;36m[K^[m[K
+[8.151s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[8.151s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Utilities.cc:22[m[K:
+[8.151s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[8.151s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[8.151s]       |                                                                        [01;36m[K^[m[K
+[8.757s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRegularWaveSimulation.cc:[m[K In member function ‘[01m[Kvirtual void gz::waves::LinearRegularWaveSimulation::SetSteepness(double)[m[K’:
+[8.757s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRegularWaveSimulation.cc:581:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kvalue[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[8.757s]   581 | void LinearRegularWaveSimulation::SetSteepness([01;35m[Kdouble value[m[K)
+[8.757s]       |                                                [01;35m[K~~~~~~~^~~~~[m[K
+[9.918s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[9.919s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Physics.cc:31[m[K:
+[9.919s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[9.919s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[9.919s]       |                                                                        [01;36m[K^[m[K
+[9.958s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[9.958s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[9.958s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Wavefield.cc:27[m[K:
+[9.958s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[9.958s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[9.958s]       |                                                                        [01;36m[K^[m[K
+[11.729s] [ 23%] [32m[1mLinking CXX static library ../../lib/libgtest.a[0m
+[11.780s] [ 23%] Built target gtest
+[11.795s] [ 24%] [32mBuilding CXX object test/gtest_vendor/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[12.203s] [ 25%] [32m[1mLinking CXX shared library ../lib/libgz-waves1.so[0m
+[12.220s] [ 26%] [32m[1mLinking CXX static library ../../lib/libgtest_main.a[0m
+[12.242s] [ 26%] Built target gtest_main
+[12.455s] [ 26%] Built target gz-waves1
+[12.470s] [ 27%] [32mBuilding CXX object src/CMakeFiles/UNIT_Algorithm_TEST.dir/Algorithm_TEST.cc.o[0m
+[12.470s] [ 29%] [32mBuilding CXX object src/CMakeFiles/UNIT_CGAL_TEST.dir/CGAL_TEST.cc.o[0m
+[12.470s] [ 30%] [32mBuilding CXX object src/CMakeFiles/UNIT_LinearRandomFFTWaveSimulation_TEST.dir/LinearRandomFFTWaveSimulation_TEST.cc.o[0m
+[12.470s] [ 30%] [32mBuilding CXX object src/CMakeFiles/UNIT_LinearRegularWaveSimulation_TEST.dir/LinearRegularWaveSimulation_TEST.cc.o[0m
+[12.470s] [ 31%] [32mBuilding CXX object src/CMakeFiles/UNIT_Grid_TEST.dir/Grid_TEST.cc.o[0m
+[12.471s] [ 32%] [32mBuilding CXX object src/CMakeFiles/UNIT_Wavefield_TEST.dir/Wavefield_TEST.cc.o[0m
+[12.471s] [ 34%] [32mBuilding CXX object src/CMakeFiles/UNIT_WaveSpreadingFunction_TEST.dir/WaveSpreadingFunction_TEST.cc.o[0m
+[12.471s] [ 34%] [32mBuilding CXX object src/CMakeFiles/UNIT_TriangulatedGrid_TEST.dir/TriangulatedGrid_TEST.cc.o[0m
+[12.471s] [ 36%] [32mBuilding CXX object src/CMakeFiles/UNIT_Geometry_TEST.dir/Geometry_TEST.cc.o[0m
+[12.471s] [ 36%] [32mBuilding CXX object src/CMakeFiles/UNIT_EigenFFTW_TEST.dir/EigenFFTW_TEST.cc.o[0m
+[12.471s] [ 37%] [32mBuilding CXX object src/systems/hydrodynamics/CMakeFiles/gz-waves1-hydrodynamics-system.dir/Collision.cc.o[0m
+[12.472s] [ 39%] [32mBuilding CXX object src/CMakeFiles/UNIT_MeshTools_TEST.dir/MeshTools_TEST.cc.o[0m
+[12.472s] [ 39%] [32mBuilding CXX object src/CMakeFiles/UNIT_Physics_TEST.dir/Physics_TEST.cc.o[0m
+[12.472s] [ 41%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/DisplacementMap.cc.o[0m
+[12.472s] [ 41%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_EigenReturnByValue.dir/EigenReturnByValue.cc.o[0m
+[12.472s] [ 43%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_LinearRandomFFTWaveSimBaseAmplitudes.dir/LinearRandomFFTWaveSimBaseAmplitudes.cc.o[0m
+[12.472s] [ 45%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/OceanGeometry.cc.o[0m
+[12.472s] [ 45%] [32mBuilding CXX object src/systems/dynamic/CMakeFiles/gz-waves1-dynamic-geometry-system.dir/DynamicGeometry.cc.o[0m
+[12.473s] [ 45%] [32mBuilding CXX object src/systems/hydrodynamics/CMakeFiles/gz-waves1-hydrodynamics-system.dir/Hydrodynamics.cc.o[0m
+[12.473s] [ 47%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/BaseRenderEngineExtension.cc.o[0m
+[12.473s] [ 50%] [32mBuilding CXX object test/plots/CMakeFiles/PLOT_LinearRandomWaves.dir/PLOT_LinearRandomWaves.cc.o[0m
+[12.473s] [ 50%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_LinearRandomFFTWaveSimDisplacements.dir/LinearRandomFFTWaveSimDisplacements.cc.o[0m
+[12.473s] [ 50%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_LinearRegularWaveSimDisplacements.dir/LinearRegularWaveSimDisplacements.cc.o[0m
+[12.473s] [ 47%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-waves-model-system.dir/WavesModel.cc.o[0m
+[12.473s] [ 51%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_LinearRandomFFTWaveSimElevationAt.dir/LinearRandomFFTWaveSimElevationAt.cc.o[0m
+[12.474s] [ 51%] [32mBuilding CXX object test/plots/CMakeFiles/PLOT_GnuPlotExample.dir/PLOT_GnuPlotExample.cc.o[0m
+[12.474s] [ 52%] [32mBuilding CXX object test/plots/CMakeFiles/PLOT_LinearRandomFFTWaves.dir/PLOT_LinearRandomFFTWaves.cc.o[0m
+[12.475s] [ 53%] [32mBuilding CXX object test/plots/CMakeFiles/PLOT_LinearRegularWaves.dir/PLOT_LinearRegularWaves.cc.o[0m
+[12.476s] [ 54%] [32mBuilding CXX object test/plots/CMakeFiles/PLOT_WaveSpectrum.dir/PLOT_WaveSpectrum.cc.o[0m
+[12.476s] [ 55%] [32mBuilding CXX object src/CMakeFiles/UNIT_WaveSpectrum_TEST.dir/WaveSpectrum_TEST.cc.o[0m
+[12.485s] [ 56%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_LinearRandomFFTWaveSimCurrentAmplitudes.dir/LinearRandomFFTWaveSimCurrentAmplitudes.cc.o[0m
+[12.485s] [ 58%] [32mBuilding CXX object test/performance/CMakeFiles/PERFORMANCE_WaveSpectrumECKV.dir/WaveSpectrumECKV.cc.o[0m
+[12.686s] [ 59%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/OceanVisual.cc.o[0m
+[13.308s] [ 60%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_EigenReturnByValue[0m
+[13.493s] [ 61%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/RenderEngineExtension.cc.o[0m
+[13.547s] [ 61%] Built target PERFORMANCE_EigenReturnByValue
+[13.556s] [ 62%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/RenderEngineExtensionManager.cc.o[0m
+[13.654s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_GnuPlotExample.cc:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[13.657s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_GnuPlotExample.cc:30:18:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K-Wunused-result[m[K]
+[13.657s]    30 |       [01;35m[Kstd::system(s.c_str())[m[K;
+[13.657s]       |       [01;35m[K~~~~~~~~~~~^~~~~~~~~~~[m[K
+[14.018s] [ 63%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_LinearRandomFFTWaveSimCurrentAmplitudes[0m
+[14.036s] [ 63%] [32m[1mLinking CXX executable ../bin/UNIT_Algorithm_TEST[0m
+[14.121s] [ 64%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_LinearRegularWaveSimDisplacements[0m
+[14.175s] [ 64%] Built target UNIT_Algorithm_TEST
+[14.183s] [ 65%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/RenderEngineExtensionPlugin.cc.o[0m
+[14.221s] [ 65%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_LinearRandomFFTWaveSimBaseAmplitudes[0m
+[14.268s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRandomFFTWaves.cc:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[14.268s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRandomFFTWaves.cc:39:18:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K-Wunused-result[m[K]
+[14.268s]    39 |       [01;35m[Kstd::system(s.c_str())[m[K;
+[14.268s]       |       [01;35m[K~~~~~~~~~~~^~~~~~~~~~~[m[K
+[14.298s] [ 65%] Built target PERFORMANCE_LinearRandomFFTWaveSimCurrentAmplitudes
+[14.303s] [ 66%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_LinearRandomFFTWaveSimElevationAt[0m
+[14.304s] [ 67%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering.dir/SceneNodeFactory.cc.o[0m
+[14.410s] [ 68%] [32m[1mLinking CXX executable ../../bin/PLOT_GnuPlotExample[0m
+[14.470s] [ 68%] Built target PERFORMANCE_LinearRandomFFTWaveSimBaseAmplitudes
+[14.505s] [ 68%] Built target PLOT_GnuPlotExample
+[14.515s] [ 69%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_LinearRandomFFTWaveSimDisplacements[0m
+[14.517s] [ 69%] Built target PERFORMANCE_LinearRandomFFTWaveSimElevationAt
+[14.553s] [ 69%] Built target PERFORMANCE_LinearRegularWaveSimDisplacements
+[14.553s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRandomWaves.cc:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[14.553s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRandomWaves.cc:39:18:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K-Wunused-result[m[K]
+[14.553s]    39 |       [01;35m[Kstd::system(s.c_str())[m[K;
+[14.553s]       |       [01;35m[K~~~~~~~~~~~^~~~~~~~~~~[m[K
+[14.563s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_WaveSpectrum.cc:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[14.563s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_WaveSpectrum.cc:50:18:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K-Wunused-result[m[K]
+[14.564s]    50 |       [01;35m[Kstd::system(s.c_str())[m[K;
+[14.564s]       |       [01;35m[K~~~~~~~~~~~^~~~~~~~~~~[m[K
+[14.587s] [ 70%] [32m[1mLinking CXX executable ../bin/UNIT_EigenFFTW_TEST[0m
+[14.621s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRegularWaves.cc:[m[K In function ‘[01m[Kint main(int, const char**)[m[K’:
+[14.621s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/test/plots/PLOT_LinearRegularWaves.cc:39:18:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’ declared with attribute ‘[01m[Kwarn_unused_result[m[K’ [[01;35m[K-Wunused-result[m[K]
+[14.621s]    39 |       [01;35m[Kstd::system(s.c_str())[m[K;
+[14.621s]       |       [01;35m[K~~~~~~~~~~~^~~~~~~~~~~[m[K
+[14.636s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[14.636s]                  from [01m[K/usr/include/OGRE-2.3/OgreItem.h:31[m[K,
+[14.636s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/dynamic/DynamicGeometry.cc:43[m[K:
+[14.636s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[14.636s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[14.636s]       |                                                                                                      [01;36m[K^[m[K
+[14.658s] [ 70%] Built target PERFORMANCE_LinearRandomFFTWaveSimDisplacements
+[14.730s] [ 70%] Built target UNIT_EigenFFTW_TEST
+[14.910s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[14.910s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/MeshTools_TEST.cc:21[m[K:
+[14.910s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[14.910s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[14.910s]       |                                                                        [01;36m[K^[m[K
+[14.944s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[14.944s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Physics_TEST.cc:23[m[K:
+[14.945s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[14.945s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[14.945s]       |                                                                        [01;36m[K^[m[K
+[15.235s] [ 72%] [32m[1mLinking CXX executable ../../bin/PLOT_LinearRandomFFTWaves[0m
+[15.360s] [ 73%] [32m[1mLinking CXX executable ../bin/UNIT_WaveSpectrum_TEST[0m
+[15.421s] [ 73%] Built target PLOT_LinearRandomFFTWaves
+[15.484s] [ 74%] [32m[1mLinking CXX executable ../../bin/PLOT_WaveSpectrum[0m
+[15.502s] [ 75%] [32m[1mLinking CXX executable ../../bin/PLOT_LinearRandomWaves[0m
+[15.516s] [ 76%] [32m[1mLinking CXX executable ../../bin/PERFORMANCE_WaveSpectrumECKV[0m
+[15.529s] [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtensionManager.cc:463:13:[m[K [01;35m[Kwarning: [m[K'GZ_RENDERING_ENGINE_INSTALL_DIR' macro is deprecated, use gz::rendering::getEngineInstallDir() function instead. 
+[15.529s]   463 |   systemPath[01;35m[Ks.AddPluginPaths({GZ_RENDERING_ENGINE_INSTALL_DIR});[m[K
+[15.529s]       |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                                                                
+[15.600s] [ 76%] Built target UNIT_WaveSpectrum_TEST
+[15.601s] [ 76%] Built target PLOT_WaveSpectrum
+[15.615s] [ 77%] [32m[1mLinking CXX executable ../../bin/PLOT_LinearRegularWaves[0m
+[15.684s] [ 77%] Built target PLOT_LinearRandomWaves
+[15.704s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[15.704s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[15.704s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[15.704s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.cc:16[m[K:
+[15.704s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[15.704s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[15.704s]       |                                                                        [01;36m[K^[m[K
+[15.710s] [ 78%] [32m[1mLinking CXX executable ../bin/UNIT_LinearRandomFFTWaveSimulation_TEST[0m
+[15.720s] [ 78%] Built target PLOT_LinearRegularWaves
+[15.728s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[15.729s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[15.729s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/LinearRegularWaveSimulation_TEST.cc:24[m[K:
+[15.729s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[15.729s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[15.729s]       |                                                                        [01;36m[K^[m[K
+[15.763s] [ 78%] Built target PERFORMANCE_WaveSpectrumECKV
+[15.846s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[15.846s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[15.847s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[15.847s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[15.847s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtension.hh:45[m[K,
+[15.847s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/BaseRenderEngineExtension.hh:27[m[K,
+[15.847s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/BaseRenderEngineExtension.cc:16[m[K:
+[15.847s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[15.847s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[15.847s]       |                                                                        [01;36m[K^[m[K
+[15.847s] [ 78%] Built target UNIT_LinearRandomFFTWaveSimulation_TEST
+[16.479s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[16.479s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[16.479s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[16.479s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[16.479s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtension.hh:45[m[K,
+[16.479s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtensionManager.cc:44[m[K:
+[16.479s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[16.479s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[16.479s]       |                                                                        [01;36m[K^[m[K
+[16.552s] [ 78%] [32m[1mLinking CXX executable ../bin/UNIT_WaveSpreadingFunction_TEST[0m
+[16.749s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[16.749s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[16.749s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[16.749s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[16.749s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtension.hh:45[m[K,
+[16.749s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtension.cc:16[m[K:
+[16.749s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[16.749s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[16.749s]       |                                                                        [01;36m[K^[m[K
+[16.762s] [ 78%] Built target UNIT_WaveSpreadingFunction_TEST
+[16.950s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[16.950s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/MeshTools.hh:28[m[K,
+[16.950s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/Geometry_TEST.cc:25[m[K:
+[16.950s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[16.950s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[16.950s]       |                                                                        [01;36m[K^[m[K
+[17.451s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[17.451s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[17.451s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[17.451s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[17.451s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.cc:16[m[K:
+[17.451s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[17.451s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[17.451s]       |                                                                        [01;36m[K^[m[K
+[17.609s] [ 79%] [32m[1mLinking CXX executable ../bin/UNIT_Wavefield_TEST[0m
+[17.746s] [ 79%] Built target UNIT_Wavefield_TEST
+[18.109s] [ 80%] [32m[1mLinking CXX executable ../bin/UNIT_TriangulatedGrid_TEST[0m
+[18.304s] [ 80%] Built target UNIT_TriangulatedGrid_TEST
+[18.400s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[18.400s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/MeshTools.hh:28[m[K,
+[18.400s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/CGAL_TEST.cc:48[m[K:
+[18.400s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[18.400s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[18.400s]       |                                                                        [01;36m[K^[m[K
+[18.840s] [ 81%] [32m[1mLinking CXX executable ../bin/UNIT_Grid_TEST[0m
+[18.969s] [ 81%] Built target UNIT_Grid_TEST
+[19.060s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[19.061s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/MeshTools.hh:28[m[K,
+[19.061s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/hydrodynamics/Hydrodynamics.cc:54[m[K:
+[19.061s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[19.061s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[19.061s]       |                                                                        [01;36m[K^[m[K
+[19.457s] [ 82%] [32m[1mLinking CXX executable ../bin/UNIT_MeshTools_TEST[0m
+[19.587s] [ 82%] Built target UNIT_MeshTools_TEST
+[19.835s] [ 83%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-waves-model-system.so[0m
+[19.864s] [ 84%] [32m[1mLinking CXX executable ../bin/UNIT_Physics_TEST[0m
+[19.968s] [ 84%] Built target gz-waves1-waves-model-system
+[20.038s] [ 84%] Built target UNIT_Physics_TEST
+[20.131s] [ 86%] [32m[1mLinking CXX executable ../bin/UNIT_LinearRegularWaveSimulation_TEST[0m
+[20.255s] [ 86%] Built target UNIT_LinearRegularWaveSimulation_TEST
+[20.384s] [ 87%] [32m[1mLinking CXX executable ../bin/UNIT_Geometry_TEST[0m
+[20.515s] [ 87%] Built target UNIT_Geometry_TEST
+[20.597s] [ 88%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-rendering.so[0m
+[20.685s] [ 88%] Built target gz-waves1-rendering
+[20.697s] [ 89%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2OceanGeometry.cc.o[0m
+[20.697s] [ 90%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2SceneNodeFactory.cc.o[0m
+[20.698s] [ 90%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2DisplacementMap.cc.o[0m
+[20.698s] [ 91%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2DynamicMesh.cc.o[0m
+[20.698s] [ 93%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2RenderEngineExtension.cc.o[0m
+[20.698s] [ 93%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-rendering-ogre2.dir/Ogre2OceanVisual.cc.o[0m
+[20.698s] [ 94%] [32mBuilding CXX object src/systems/waves/CMakeFiles/gz-waves1-waves-visual-system.dir/WavesVisual.cc.o[0m
+[21.119s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[21.119s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2OceanGeometry.cc:18[m[K:
+[21.119s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[21.119s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[21.119s]       |                                                                        [01;36m[K^[m[K
+[21.132s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[21.132s]                  from [01m[K/usr/include/OGRE-2.3/Hlms/Pbs/OgreHlmsPbsPrerequisites.h:31[m[K,
+[21.132s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2Material.hh:29[m[K,
+[21.132s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2OceanGeometry.cc:19[m[K:
+[21.132s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[21.132s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[21.132s]       |                                                                                                      [01;36m[K^[m[K
+[21.257s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[21.257s]                  from [01m[K/usr/include/OGRE-2.3/OgrePixelFormatGpu.h:31[m[K,
+[21.257s]                  from [01m[K/usr/include/OGRE-2.3/OgreHlmsPso.h:31[m[K,
+[21.257s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2DynamicMesh.hh:52[m[K,
+[21.257s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2DynamicMesh.cc:35[m[K:
+[21.257s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[21.257s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[21.257s]       |                                                                                                      [01;36m[K^[m[K
+[22.146s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[22.146s]                  from [01m[K/usr/include/OGRE-2.3/Ogre.h:31[m[K,
+[22.146s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2Includes.hh:32[m[K,
+[22.146s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2BoundingBoxCamera.hh:32[m[K,
+[22.146s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2.hh:25[m[K,
+[22.146s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2DisplacementMap.hh:28[m[K,
+[22.146s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2DisplacementMap.cc:16[m[K:
+[22.146s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[22.146s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[22.146s]       |                                                                                                      [01;36m[K^[m[K
+[22.353s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[22.353s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[22.353s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2OceanVisual.hh:24[m[K,
+[22.353s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2OceanVisual.cc:16[m[K:
+[22.353s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[22.353s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[22.353s]       |                                                                        [01;36m[K^[m[K
+[22.576s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[22.576s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[22.576s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[22.576s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[22.576s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2SceneNodeFactory.hh:25[m[K,
+[22.576s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2SceneNodeFactory.cc:16[m[K:
+[22.576s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[22.576s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[22.576s]       |                                                                        [01;36m[K^[m[K
+[22.614s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[22.614s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[22.614s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/OceanVisual.hh:29[m[K,
+[22.614s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/SceneNodeFactory.hh:27[m[K,
+[22.614s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/RenderEngineExtension.hh:45[m[K,
+[22.614s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/BaseRenderEngineExtension.hh:27[m[K,
+[22.615s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2RenderEngineExtension.hh:31[m[K,
+[22.615s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2RenderEngineExtension.cc:16[m[K:
+[22.615s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[22.615s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[22.615s]       |                                                                        [01;36m[K^[m[K
+[23.674s] [ 95%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-dynamic-geometry-system.so[0m
+[23.847s] [ 95%] Built target gz-waves1-dynamic-geometry-system
+[24.025s] In file included from [01m[K/usr/include/gz/common5/gz/common.hh:35[m[K,
+[24.025s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/OceanTile.hh:24[m[K,
+[24.025s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/WavesVisual.cc:74[m[K:
+[24.025s] [01m[K/usr/include/gz/common5/gz/common/SuppressWarning.hh:23:72:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: gz-common SuppressWarning is deprecated, use gz-utils[m[K’
+[24.025s]    23 | #pragma message("gz-common SuppressWarning is deprecated, use gz-utils"[01;36m[K)[m[K
+[24.025s]       |                                                                        [01;36m[K^[m[K
+[24.358s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[24.358s]                  from [01m[K/usr/include/OGRE-2.3/Hlms/Pbs/OgreHlmsPbsPrerequisites.h:31[m[K,
+[24.358s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2Material.hh:29[m[K,
+[24.358s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2OceanVisual.cc:20[m[K:
+[24.358s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[24.358s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[24.359s]       |                                                                                                      [01;36m[K^[m[K
+[24.629s] In file included from [01m[K/usr/include/OGRE-2.3/OgrePrerequisites.h:30[m[K,
+[24.629s]                  from [01m[K/usr/include/OGRE-2.3/Ogre.h:31[m[K,
+[24.629s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2Includes.hh:32[m[K,
+[24.629s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2/Ogre2BoundingBoxCamera.hh:32[m[K,
+[24.629s]                  from [01m[K/usr/include/gz/rendering7/gz/rendering/ogre2.hh:25[m[K,
+[24.629s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2DisplacementMap.hh:28[m[K,
+[24.629s]                  from [01m[K/home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/src/systems/waves/Ogre2SceneNodeFactory.cc:25[m[K:
+[24.629s] [01m[K/usr/include/OGRE-2.3/OgrePlatform.h:360:102:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Ogre can't tell whether this is a debug build. If it is, please add _DEBUG to the preprocessor definitions. Otherwise, you can set OGRE_IGNORE_UNKNOWN_DEBUG to suppress this warning. Ogre will assume this is not a debug build by default. To add _DEBUG with g++, invoke g++ with the argument -D_DEBUG. To add it in CMake, include set( CMAKE_CXX_FLAGS_DEBUG "${CMAKE_CXX_FLAGS_DEBUG} -DDEBUG=1 -D_DEBUG=1" ) at the top of your CMakeLists.txt file. IDEs usually provide the possibility to add preprocessor definitions in the build settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG.[m[K’
+[24.629s]   360 |     "settings. You can also manually set OGRE_DEBUG_MODE to either 1 or 0 instead of adding _DEBUG." [01;36m[K)[m[K
+[24.629s]       |                                                                                                      [01;36m[K^[m[K
+[26.157s] [ 96%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-hydrodynamics-system.so[0m
+[26.336s] [ 96%] Built target gz-waves1-hydrodynamics-system
+[29.320s] [ 97%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-waves-visual-system.so[0m
+[29.470s] [ 97%] Built target gz-waves1-waves-visual-system
+[29.545s] [ 98%] [32m[1mLinking CXX shared library ../../../lib/libgz-waves1-rendering-ogre2.so[0m
+[29.697s] [ 98%] Built target gz-waves1-rendering-ogre2
+[30.633s] [100%] [32m[1mLinking CXX executable ../bin/UNIT_CGAL_TEST[0m
+[30.814s] [100%] Built target UNIT_CGAL_TEST
+[30.823s] Invoked command in '/home/blueboat_sitl/gz_ws/build/gz-waves1' returned '0': /usr/bin/cmake --build /home/blueboat_sitl/gz_ws/build/gz-waves1 -- -j32 -l32
+[30.825s] Invoking command in '/home/blueboat_sitl/gz_ws/build/gz-waves1': /usr/bin/cmake --install /home/blueboat_sitl/gz_ws/build/gz-waves1
+[30.829s] -- Install configuration: "RelWithDebInfo"
+[30.829s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-all/gz-waves1-all-config.cmake
+[30.829s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-all/gz-waves1-all-config-version.cmake
+[30.829s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-all/gz-waves1-all-targets.cmake
+[30.830s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/detail/Export.hh
+[30.830s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Export.hh
+[30.830s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1.so.1.0.0
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1.so.1
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1.so
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1/gz-waves1-config.cmake
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1/gz-waves1-config-version.cmake
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1/gz-waves1-targets.cmake
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1/gz-waves1-targets-relwithdebinfo.cmake
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1.pc
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/dynamic-geometry-system/detail/Export.hh
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/dynamic-geometry-system/Export.hh
+[30.846s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-dynamic-geometry-system.so.1.0.0
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-dynamic-geometry-system.so.1
+[30.849s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-dynamic-geometry-system.so.1.0.0" to ""
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-dynamic-geometry-system.so
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-dynamic-geometry-system/gz-waves1-dynamic-geometry-system-config.cmake
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-dynamic-geometry-system/gz-waves1-dynamic-geometry-system-config-version.cmake
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-dynamic-geometry-system/gz-waves1-dynamic-geometry-system-targets.cmake
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-dynamic-geometry-system/gz-waves1-dynamic-geometry-system-targets-relwithdebinfo.cmake
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-dynamic-geometry-system.pc
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/hydrodynamics-system/detail/Export.hh
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/hydrodynamics-system/Export.hh
+[30.849s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-hydrodynamics-system.so.1.0.0
+[30.854s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-hydrodynamics-system.so.1
+[30.855s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-hydrodynamics-system.so.1.0.0" to ""
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-hydrodynamics-system.so
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-hydrodynamics-system/gz-waves1-hydrodynamics-system-config.cmake
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-hydrodynamics-system/gz-waves1-hydrodynamics-system-config-version.cmake
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-hydrodynamics-system/gz-waves1-hydrodynamics-system-targets.cmake
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-hydrodynamics-system/gz-waves1-hydrodynamics-system-targets-relwithdebinfo.cmake
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-hydrodynamics-system.pc
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/rendering/detail/Export.hh
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/rendering/Export.hh
+[30.855s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering.so.1.0.0
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering.so.1
+[30.857s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering.so.1.0.0" to ""
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering.so
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering/gz-waves1-rendering-config.cmake
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering/gz-waves1-rendering-config-version.cmake
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering/gz-waves1-rendering-targets.cmake
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering/gz-waves1-rendering-targets-relwithdebinfo.cmake
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-rendering.pc
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/rendering-ogre2/detail/Export.hh
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/rendering-ogre2/Export.hh
+[30.857s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering-ogre2.so.1.0.0
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering-ogre2.so.1
+[30.861s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering-ogre2.so.1.0.0" to ""
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-rendering-ogre2.so
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering-ogre2/gz-waves1-rendering-ogre2-config.cmake
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering-ogre2/gz-waves1-rendering-ogre2-config-version.cmake
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering-ogre2/gz-waves1-rendering-ogre2-targets.cmake
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-rendering-ogre2/gz-waves1-rendering-ogre2-targets-relwithdebinfo.cmake
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-rendering-ogre2.pc
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/waves-visual-system/detail/Export.hh
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/waves-visual-system/Export.hh
+[30.861s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-visual-system.so.1.0.0
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-visual-system.so.1
+[30.865s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-visual-system.so.1.0.0" to ""
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-visual-system.so
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-visual-system/gz-waves1-waves-visual-system-config.cmake
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-visual-system/gz-waves1-waves-visual-system-config-version.cmake
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-visual-system/gz-waves1-waves-visual-system-targets.cmake
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-visual-system/gz-waves1-waves-visual-system-targets-relwithdebinfo.cmake
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-waves-visual-system.pc
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/waves-model-system/detail/Export.hh
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/waves-model-system/Export.hh
+[30.865s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-model-system.so.1.0.0
+[30.867s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-model-system.so.1
+[30.868s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-model-system.so.1.0.0" to ""
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/libgz-waves1-waves-model-system.so
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-model-system/gz-waves1-waves-model-system-config.cmake
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-model-system/gz-waves1-waves-model-system-config-version.cmake
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-model-system/gz-waves1-waves-model-system-targets.cmake
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/cmake/gz-waves1-waves-model-system/gz-waves1-waves-model-system-targets-relwithdebinfo.cmake
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/lib/pkgconfig/gz-waves1-waves-model-system.pc
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/components/Wavefield.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Algorithm.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/CGALTypes.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Convert.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Geometry.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Grid.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/LinearRandomFFTWaveSimulation.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/LinearRandomWaveSimulation.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/LinearRegularWaveSimulation.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/MeshTools.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/OceanTile.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/PhysicalConstants.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Physics.hh
+[30.868s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/TriangulatedGrid.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/TrochoidIrregularWaveSimulation.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Types.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Utilities.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/WaveParameters.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/WaveSimulation.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/WaveSpectrum.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/WaveSpreadingFunction.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/Wavefield.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/WavefieldSampler.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/config.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/include/gz/waves1/gz/waves/components.hh
+[30.869s] -- Installing: /home/blueboat_sitl/gz_ws/install/bin/PLOT_GnuPlotExample
+[30.870s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/bin/PLOT_GnuPlotExample" to ""
+[30.870s] -- Installing: /home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRandomFFTWaves
+[30.870s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRandomFFTWaves" to ""
+[30.870s] -- Installing: /home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRandomWaves
+[30.871s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRandomWaves" to ""
+[30.871s] -- Installing: /home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRegularWaves
+[30.871s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/bin/PLOT_LinearRegularWaves" to ""
+[30.871s] -- Installing: /home/blueboat_sitl/gz_ws/install/bin/PLOT_WaveSpectrum
+[30.872s] -- Set runtime path of "/home/blueboat_sitl/gz_ws/install/bin/PLOT_WaveSpectrum" to ""
+[30.874s] Invoked command in '/home/blueboat_sitl/gz_ws/build/gz-waves1' returned '0': /usr/bin/cmake --install /home/blueboat_sitl/gz_ws/build/gz-waves1

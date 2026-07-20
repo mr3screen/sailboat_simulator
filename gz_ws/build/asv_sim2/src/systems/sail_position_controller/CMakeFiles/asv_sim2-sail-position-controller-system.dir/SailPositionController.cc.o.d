@@ -416,6 +416,7 @@ src/systems/sail_position_controller/CMakeFiles/asv_sim2-sail-position-controlle
  /usr/include/gz/common5/gz/common/profiler/Export.hh \
  /usr/include/gz/common5/gz/common/profiler/detail/Export.hh \
  /usr/include/gz/common5/gz/common/SingletonT.hh \
+ /usr/include/gz/common5/gz/common/ProfilerImpl.hh \
  /usr/include/gz/math7/gz/math/PID.hh \
  /usr/include/gz/plugin2/gz/plugin/Register.hh \
  /usr/include/gz/plugin2/gz/plugin/detail/Register.hh \

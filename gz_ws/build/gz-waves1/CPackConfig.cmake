@@ -47,7 +47,7 @@ set(CPACK_RESOURCE_FILE_README "/usr/share/cmake-3.22/Templates/CPack.GenericDes
 set(CPACK_RESOURCE_FILE_WELCOME "/usr/share/cmake-3.22/Templates/CPack.GenericWelcome.txt")
 set(CPACK_SET_DESTDIR "OFF")
 set(CPACK_SOURCE_GENERATOR "TBZ2;ZIP")
-set(CPACK_SOURCE_IGNORE_FILES "TODO;.hg/;.sw.$;/build/;.hgtags;.hgignore;appveyor.yml;.travis.yml;codecov.yml")
+set(CPACK_SOURCE_IGNORE_FILES "/\\.git/;TODO;.hg/;.sw.$;/build/;.hgtags;.hgignore;appveyor.yml;.travis.yml;codecov.yml")
 set(CPACK_SOURCE_OUTPUT_CONFIG_FILE "/home/blueboat_sitl/gz_ws/build/gz-waves1/CPackSourceConfig.cmake")
 set(CPACK_SYSTEM_NAME "Linux")
 set(CPACK_THREADS "1")

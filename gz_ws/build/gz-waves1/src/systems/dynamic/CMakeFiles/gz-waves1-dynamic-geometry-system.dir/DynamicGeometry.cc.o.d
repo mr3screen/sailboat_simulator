@@ -611,6 +611,7 @@ src/systems/dynamic/CMakeFiles/gz-waves1-dynamic-geometry-system.dir/DynamicGeom
  /usr/include/gz/common5/gz/common/profiler/Export.hh \
  /usr/include/gz/common5/gz/common/profiler/detail/Export.hh \
  /usr/include/gz/common5/gz/common/SingletonT.hh \
+ /usr/include/gz/common5/gz/common/ProfilerImpl.hh \
  /usr/include/gz/plugin2/gz/plugin/Register.hh \
  /usr/include/gz/plugin2/gz/plugin/detail/Register.hh \
  /usr/include/gz/plugin2/gz/plugin/Info.hh \
@@ -1412,10 +1413,10 @@ src/systems/dynamic/CMakeFiles/gz-waves1-dynamic-geometry-system.dir/DynamicGeom
  /usr/include/gz/math7/gz/math/Box.hh \
  /usr/include/gz/math7/gz/math/detail/WellOrderedVector.hh \
  /usr/include/gz/math7/gz/math/detail/Box.hh \
- /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/sdformat13/sdf/Cylinder.hh \
  /usr/include/gz/math7/gz/math/Cylinder.hh \
  /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/WetVolume.hh \
  /usr/include/gz/sdformat13/sdf/Plane.hh \
  /usr/include/gz/sdformat13/sdf/Sphere.hh \
  /usr/include/gz/math7/gz/math/Sphere.hh \

@@ -97,12 +97,12 @@ bin/UNIT_LiftDragModel_TEST: lib/libgtest_main.a
 bin/UNIT_LiftDragModel_TEST: lib/libasv_sim2.so.2.0.0
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-msgs9.so.9.5.1
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libprotobuf.so
-bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-common5-profiler.so.5.7.1
-bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-common5.so.5.7.1
+bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-common5-profiler.so.5.8.0
+bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-common5.so.5.8.0
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libuuid.so
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libuuid.so
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libsdformat13.so.13.9.0
-bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-math7.so.7.5.1
+bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-math7.so.7.6.0
 bin/UNIT_LiftDragModel_TEST: /usr/lib/x86_64-linux-gnu/libgz-utils2.so.2.2.1
 bin/UNIT_LiftDragModel_TEST: lib/libgtest.a
 bin/UNIT_LiftDragModel_TEST: src/CMakeFiles/UNIT_LiftDragModel_TEST.dir/link.txt

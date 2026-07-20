@@ -415,6 +415,7 @@ src/systems/waves/CMakeFiles/gz-waves1-waves-model-system.dir/WavesModel.cc.o: \
  /usr/include/gz/common5/gz/common/profiler/Export.hh \
  /usr/include/gz/common5/gz/common/profiler/detail/Export.hh \
  /usr/include/gz/common5/gz/common/SingletonT.hh \
+ /usr/include/gz/common5/gz/common/ProfilerImpl.hh \
  /usr/include/gz/plugin2/gz/plugin/Register.hh \
  /usr/include/gz/plugin2/gz/plugin/detail/Register.hh \
  /usr/include/gz/plugin2/gz/plugin/Info.hh \
@@ -916,14 +917,16 @@ src/systems/waves/CMakeFiles/gz-waves1-waves-model-system.dir/WavesModel.cc.o: \
  /usr/include/gz/math7/gz/math/Box.hh \
  /usr/include/gz/math7/gz/math/detail/WellOrderedVector.hh \
  /usr/include/gz/math7/gz/math/detail/Box.hh \
- /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/sdformat13/sdf/Camera.hh \
  /usr/include/gz/sdformat13/sdf/Capsule.hh \
  /usr/include/gz/math7/gz/math/Capsule.hh \
  /usr/include/gz/math7/gz/math/detail/Capsule.hh \
- /usr/include/gz/sdformat13/sdf/Cylinder.hh \
  /usr/include/gz/math7/gz/math/Cylinder.hh \
  /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/WetVolume.hh \
+ /usr/include/gz/math7/gz/math/Sphere.hh \
+ /usr/include/gz/math7/gz/math/detail/Sphere.hh \
+ /usr/include/gz/sdformat13/sdf/Cylinder.hh \
  /usr/include/gz/sdformat13/sdf/Ellipsoid.hh \
  /usr/include/gz/math7/gz/math/Ellipsoid.hh \
  /usr/include/gz/math7/gz/math/detail/Ellipsoid.hh \
@@ -941,8 +944,6 @@ src/systems/waves/CMakeFiles/gz-waves1-waves-model-system.dir/WavesModel.cc.o: \
  /usr/include/gz/sdformat13/sdf/Polyline.hh \
  /usr/include/gz/sdformat13/sdf/Root.hh \
  /usr/include/gz/sdformat13/sdf/Sphere.hh \
- /usr/include/gz/math7/gz/math/Sphere.hh \
- /usr/include/gz/math7/gz/math/detail/Sphere.hh \
  /usr/include/gz/sdformat13/sdf/Surface.hh \
  /usr/include/gz/sdformat13/sdf/Visual.hh \
  /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/Wavefield.hh \
@@ -1177,6 +1178,7 @@ src/systems/waves/CMakeFiles/gz-waves1-waves-model-system.dir/WavesModel.cc.o: \
  /usr/include/gz/math7/gz/math/Spline.hh \
  /usr/include/gz/math7/gz/math/Stopwatch.hh \
  /usr/include/gz/math7/gz/math/Triangle.hh \
+ /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/math7/gz/math/Vector3Stats.hh \
  /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/WaveParameters.hh \
  /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/Types.hh \

@@ -2686,17 +2686,19 @@ src/CMakeFiles/UNIT_CGAL_TEST.dir/CGAL_TEST.cc.o: \
  /usr/include/gz/math7/gz/math/Line2.hh \
  /usr/include/gz/math7/gz/math/detail/WellOrderedVector.hh \
  /usr/include/gz/math7/gz/math/detail/Box.hh \
- /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/math7/gz/math/Capsule.hh \
  /usr/include/gz/math7/gz/math/detail/Capsule.hh \
+ /usr/include/gz/math7/gz/math/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
+ /usr/include/gz/math7/gz/math/detail/WetVolume.hh \
  /usr/include/gz/math7/gz/math/Inertial.hh \
  /usr/include/gz/math7/gz/math/Matrix6.hh \
  /usr/include/gz/math7/gz/math/Pose3.hh \
+ /usr/include/gz/math7/gz/math/Sphere.hh \
+ /usr/include/gz/math7/gz/math/detail/Sphere.hh \
  /usr/include/gz/math7/gz/math/Color.hh \
  /usr/include/gz/math7/gz/math/Cone.hh \
  /usr/include/gz/math7/gz/math/detail/Cone.hh \
- /usr/include/gz/math7/gz/math/Cylinder.hh \
- /usr/include/gz/math7/gz/math/detail/Cylinder.hh \
  /usr/include/gz/math7/gz/math/DiffDriveOdometry.hh \
  /usr/include/gz/math7/gz/math/Ellipsoid.hh \
  /usr/include/gz/math7/gz/math/detail/Ellipsoid.hh \
@@ -2721,8 +2723,6 @@ src/CMakeFiles/UNIT_CGAL_TEST.dir/CGAL_TEST.cc.o: \
  /usr/include/gz/math7/gz/math/SemanticVersion.hh \
  /usr/include/gz/math7/gz/math/SignalStats.hh \
  /usr/include/gz/math7/gz/math/SpeedLimiter.hh \
- /usr/include/gz/math7/gz/math/Sphere.hh \
- /usr/include/gz/math7/gz/math/detail/Sphere.hh \
  /usr/include/gz/math7/gz/math/SphericalCoordinates.hh \
  /usr/include/gz/math7/gz/math/Spline.hh \
  /usr/include/gz/math7/gz/math/Stopwatch.hh \
@@ -2733,6 +2733,7 @@ src/CMakeFiles/UNIT_CGAL_TEST.dir/CGAL_TEST.cc.o: \
  /usr/include/gz/math7/gz/math/detail/InterpolationPoint.hh \
  /usr/include/gz/math7/gz/math/detail/AxisIndex.hh \
  /usr/include/gz/math7/gz/math/Triangle.hh \
+ /usr/include/gz/math7/gz/math/Triangle3.hh \
  /usr/include/gz/math7/gz/math/Vector3Stats.hh \
  /home/blueboat_sitl/gz_ws/src/asv_wave_sim/gz-waves/include/gz/waves/Wavefield.hh \
  /usr/include/eigen3/Eigen/Dense /usr/include/eigen3/Eigen/Core \
