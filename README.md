@@ -33,13 +33,6 @@ sudo ./build.sh
 
 ## Build in Docker
 
-Adjust in ```run.sh```.
-
-```bash
-local_gz_ws="/home/markus/sailboat_simulator/gz_ws"
-local_SITL_Models="/home/markus/sailboat_simulator/SITL_Models"
-```
-
 ```bash
 sudo ./run.sh
 
